@@ -24,7 +24,7 @@ targets:
         CFBundleDisplayName: 词邻
         CFBundleName: WordNeighbor
         UIApplicationSceneManifest_Generation: YES
-        UILaunchScreen_Generation: YES
+        UILaunchStoryboardName: LaunchScreen
         UIRequiredDeviceCapabilities: [arm64]
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
         ITSAppUsesNonExemptEncryption: NO
