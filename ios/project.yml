@@ -1,0 +1,50 @@
+name: WordNeighbor
+options:
+  bundleIdPrefix: icu.ciling
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "15.0"
+  generateEmptyDirectories: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    ENABLE_PREVIEWS: YES
+targets:
+  WordNeighbor:
+    type: application
+    platform: iOS
+    sources:
+      - path: WordNeighbor
+    info:
+      path: WordNeighbor/Info.plist
+      properties:
+        CFBundleDisplayName: 词邻
+        CFBundleName: WordNeighbor
+        UIApplicationSceneManifest_Generation: YES
+        UILaunchScreen_Generation: YES
+        UIRequiredDeviceCapabilities: [arm64]
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        ITSAppUsesNonExemptEncryption: NO
+        NSFaceIDUsageDescription: 用于快速解锁词邻，保护你的登录凭据
+        CFBundleURLTypes:
+          - CFBundleURLName: icu.ciling.wordneighbor
+            CFBundleURLSchemes: [wordneighbor]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: icu.ciling.wordneighbor
+        CODE_SIGN_STYLE: Automatic
+        INFOPLIST_KEY_UIStatusBarStyle: UIStatusBarStyleLightContent
+        INFOPLIST_KEY_UIViewControllerBasedStatusBarAppearance: NO
+        SWIFT_EMIT_LOC_STRINGS: YES
+schemes:
+  WordNeighbor:
+    build:
+      targets:
+        WordNeighbor: all
+    run:
+      config: Debug
+    archive:
+      config: Release
